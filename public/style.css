@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    direction: rtl;
+}
+.main{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+.card{
+    background-color: whitesmoke;
+    padding: 20px;
+    color: black;
+    border-radius: 2px;
+    box-shadow: 1px 1px 5px black;
+    margin: 22px;
+    transition: all .3s linear;
+    
+}
+.card p{
+    margin: 10px;
+    width: 400px;
+    
+}
+.card h3{
+    background-color:#02101d;
+    text-align: center;
+    padding: 5px;
+    color: white;
+    margin: 10px;
+}
+
+.card a{
+    text-decoration: none;
+    color: white;
+    background-color: #02101d;
+    padding: 5px ;
+    margin: 10px;
+    border-radius: 2px;
+}
+.card:hover{
+    transform: scale(1.1);
+}

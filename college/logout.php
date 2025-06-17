@@ -1,0 +1,12 @@
+<?php
+    session_start();
+    if($_SERVER['REQUEST_METHOD'] == "POST"){
+        setcookie('remember_me2', '', time() - 3600, "/");
+        
+        session_unset();
+        session_destroy();
+        header("Location: login.php");
+    }
+    else{
+        header("Location: login.php");
+    }
